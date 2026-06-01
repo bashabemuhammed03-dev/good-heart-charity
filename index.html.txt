@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Heart Charity Foundation</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f4f7ff;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(90deg,#0d6efd,#6610f2);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.logo{
+width:80px;
+height:80px;
+border-radius:50%;
+background:white;
+color:#0d6efd;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+font-weight:bold;
+margin:auto;
+}
+
+/* NAV */
+nav{
+background:#111;
+text-align:center;
+padding:10px;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+/* SECTIONS */
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+.button{
+display:inline-block;
+padding:10px 15px;
+margin:5px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+}
+
+.mtn{background:#ffcc00;color:black;}
+.airtel{background:#e60000;}
+.paypal{background:#003087;}
+.wa{background:#25D366;}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">GH</div>
+<h1>Good Heart Charity Foundation</h1>
+<p>Helping Communities With Love, Hope & Support</p>
+
+<!-- DONATION BUTTONS -->
+<a class="button mtn" href="tel:*165*1*1001103357560#">MTN Donate</a>
+<a class="button airtel" href="tel:+256752363718">Airtel Donate</a>
+<a class="button paypal" href="https://paypal.me/yourlink">PayPal</a>
+<a class="button wa" href="https://wa.me/256752363718">WhatsApp</a>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<section id="home" class="card">
+<h2>Welcome</h2>
+<p>We are a charity organization helping vulnerable children, youth, and families through education, food support, and empowerment programs.</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="card">
+<h2>Our Projects</h2>
+<ul>
+<li>Education Sponsorship</li>
+<li>Food Distribution</li>
+<li>Youth Skills Training</li>
+<li>Computer & Website Training</li>
+</ul>
+</section>
+
+<!-- DONATION -->
+<section class="card">
+<h2>Donate</h2>
+<p><b>Equity Bank:</b> 1001103357560</p>
+<p>Your support changes lives.</p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="card">
+<h2>Gallery</h2>
+<p>Upload images later when hosting on Firebase or Google Sites.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="card">
+<h2>Contact Us</h2>
+<p>Email: info@goodheartcharity.org</p>
+<p>Phone: +256752363718</p>
+
+<a class="button wa" href="https://wa.me/256752363718">Chat on WhatsApp</a>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 Good Heart Charity Foundation</p>
+</footer>
+
+</body>
+</html>
